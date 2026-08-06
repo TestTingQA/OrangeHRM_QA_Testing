@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="4" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-05T06:56:07 EDT" name="Default suite" finished-at="2026-08-05T06:57:14 EDT" duration-ms="66521">
+    <groups>
+    </groups>
+    <test started-at="2026-08-05T06:56:07 EDT" name="Default test" finished-at="2026-08-05T06:57:14 EDT" duration-ms="66521">
+      <class name="com.OHRM.automation.tests.ORHRM_LeaveTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.OHRM.automation.tests.ORHRM_LeaveTest@128d2484]" started-at="2026-08-05T06:56:07 EDT" name="setup" finished-at="2026-08-05T06:56:19 EDT" duration-ms="12191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="LoginSetup()[pri:0, instance:com.OHRM.automation.tests.ORHRM_LeaveTest@128d2484]" started-at="2026-08-05T06:56:19 EDT" name="LoginSetup" finished-at="2026-08-05T06:56:28 EDT" duration-ms="8614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginSetup -->
+        <test-method signature="Leave_Entitlement_Management_Func()[pri:0, instance:com.OHRM.automation.tests.ORHRM_LeaveTest@128d2484]" started-at="2026-08-05T06:56:28 EDT" name="Leave_Entitlement_Management_Func" finished-at="2026-08-05T06:57:14 EDT" duration-ms="45665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Leave_Entitlement_Management_Func -->
+      </class> <!-- com.OHRM.automation.tests.ORHRM_LeaveTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
