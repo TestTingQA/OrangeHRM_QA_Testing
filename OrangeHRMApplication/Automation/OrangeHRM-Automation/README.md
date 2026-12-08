@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project is a Selenium automation testing framework developed for the OrangeHRM application. It automates key Human Resource Management workflows using Java, Selenium WebDriver, TestNG, and Maven.
+This project is a Selenium automation testing framework developed for the OrangeHRM application. It automates key Human Resource Management workflows using Java, Selenium WebDriver, TestNG,and Maven.
 
 ## Framework Design
 
